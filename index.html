@@ -40,13 +40,13 @@
     </defs>
   </svg>
 
-    <header class="top">
+  <header class="top">
     <div class="wrap top-in">
       <a class="wordmark" href="#main" aria-label="Cell Challenges, back to top">
         <svg width="28" height="28" aria-hidden="true"><use href="#seal"/></svg>
         <span>Cell Challenges</span>
       </a>
-      <a class="btn btn-ghost btn-sm" href="https://vrtl.bio/#challenge">Sign up</a>
+      <a class="btn btn-ghost btn-sm" href="#signup">Sign up</a>
     </div>
   </header>
 
@@ -71,26 +71,47 @@
     </section>
 
     <section class="focus wrap" aria-labelledby="focus-h">
-      <img class="focus-img" src="assets/img/organoid.webp" width="900" height="867" alt="A human intestinal organoid under a microscope.">
+      <img class="focus-img" src="assets/img/organoid.webp" width="900" height="867" alt="A budding intestinal organoid under brightfield microscopy.">
       <div>
-        <h2 id="focus-h" class="label">Starting with</h2>
-        <p class="focus-title">Human gut organoids</p>
-        <p>Tiny lab-grown pieces of intestine, used to study inflammatory bowel disease. That&rsquo;s our first interest. Other tissues come&nbsp;later.</p>
+        <h2 id="focus-h" class="label">Challenge 1 &middot; Spring 2027</h2>
+        <p class="focus-title">3D human organoids</p>
+        <p>Challenge 1 opens in spring 2027, with initial details shared December 24, 2026. We are finalizing the exact first tissue with outside scientific review before ordering cells. Entry is free for solo entrants and teams of up to five, and every dataset, protocol, and score goes out&nbsp;free.</p>
       </div>
     </section>
 
-    <section class="support wrap" aria-labelledby="support-h">
-      <h2 id="support-h" class="label">Support the work</h2>
-      <p class="support-title">Donations open in early&nbsp;2027.</p>
-      <p>Sponsors at higher tiers get their company on this site, plus a few other perks. No sponsor ever gets early access to data or&nbsp;results.</p>
+    <section class="support wrap" id="partners" aria-labelledby="support-h">
+      <h2 id="support-h" class="label">Partner with us</h2>
+      <p class="support-title">Opening for partners, sponsors, and runs from&nbsp;2027.</p>
+      <p>Support opens in early 2027. No sponsor, partner, or funder ever gets early access to data or&nbsp;results.</p>
+      <dl class="partner-list">
+        <div class="partner-row">
+          <dt>Open challenge runs</dt>
+          <dd>Prospective, sealed rounds on human cells for ML teams, researchers, and students. No lab required; you only need a computer.</dd>
+        </div>
+        <div class="partner-row">
+          <dt>Sponsors &amp; funders</dt>
+          <dd>Foundations, companies, and tools teams helping fund wet-lab rounds, prizes, and open data release, with no editorial control over protocols or scoring.</dd>
+        </div>
+        <div class="partner-row">
+          <dt>Scientific &amp; lab partners</dt>
+          <dd>Academic labs, organoid scientists, cell suppliers, and outside reviewers co-designing protocols, reviewing baselines, or proposing high-burden disease rounds.</dd>
+        </div>
+      </dl>
     </section>
 
-    <section class="cta wrap" aria-labelledby="cta-h">
+    <section class="cta wrap" id="signup" aria-labelledby="cta-h">
       <div class="cta-box">
-        <img class="peek" src="assets/img/pineabur-peek.webp" width="560" height="596" alt="">
-        <h2 id="cta-h">Sign up for updates</h2>
-        <p>Sign-ups and the first challenge&rsquo;s details are on&nbsp;VrtlBio.</p>
-        <a class="btn btn-dark" href="https://vrtl.bio/#challenge">Sign up on VrtlBio <span aria-hidden="true">&rarr;</span></a>
+        <img class="peek" src="assets/img/pineabur-peek.webp" width="560" height="596" alt="Pineabur, the pineapple-bear mascot in a lab coat, peeking over the box.">
+        <h2 id="cta-h">Challenge 1 starts spring&nbsp;2027.</h2>
+        <p>Sign up for updates to get the December 24 details, draft rules, and launch&nbsp;announcement.</p>
+        <form class="signup" id="signup-form">
+          <div class="signup-field">
+            <input name="email" type="email" required autocomplete="email" placeholder="Enter your email" aria-label="Email address">
+            <button class="btn btn-dark" type="submit">Sign up</button>
+          </div>
+          <p class="signup-thanks" role="status" hidden>You&rsquo;re in. We&rsquo;ll be in touch&nbsp;soon.</p>
+        </form>
+        <p class="cta-note">Join the community on <a href="https://discord.gg/5Tj6jcHVNN" target="_blank" rel="noopener">Discord</a>.</p>
       </div>
     </section>
 
@@ -100,18 +121,47 @@
     <div class="wrap">
       <p class="foot-mark"><svg width="22" height="22" aria-hidden="true"><use href="#seal"/></svg>Cell Challenges</p>
       <div class="foot-notes">
-        <p>Nonprofit status in process.</p>
-        <p>Run separately from VrtlBio, a company also founded by the project lead. VrtlBio gets no early or exclusive access to data or results.</p>
+        <p>Nonprofit project, status in process.</p>
+        <p>Run separately from VrtlBio, a for-profit company also started by the project lead. VrtlBio gets no early or exclusive access to data or results.</p>
         <p>No trackers or cookies on this page.</p>
       </div>
       <p class="credits">
         Photos: human cells by <a href="https://commons.wikimedia.org/wiki/File:SK8-18-2_human_derived_cells,_fluorescence_microscopy_(29942101073).jpg" rel="noopener">ZEISS Microscopy</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC&nbsp;BY&nbsp;2.0</a>, cropped.
-        Intestinal organoid by <a href="https://commons.wikimedia.org/wiki/File:Intestinal_organoid.PNG" rel="noopener">Meritxell Huch</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC&nbsp;BY&nbsp;4.0</a>.
+        Intestinal organoid by <a href="https://commons.wikimedia.org/wiki/File:Intestinal_organoid.PNG" rel="noopener">Meritxell Huch</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC&nbsp;BY&nbsp;4.0</a> (reference image; species not specified at source).
         Pineabur drawing is our own.
-        &middot; Last updated 12 December 2026
+        &middot; Last updated 17 December 2026
       </p>
     </div>
   </footer>
+
+  <script>
+    (() => {
+      // Same Google Apps Script sheet endpoint moved over from the old challenge sign-up form.
+      const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwRPkLZsjBk7MXovOzmJ-QVsaF-TpY75YOxXC8QoYtyxlqn7H0elOqNaCFYjIw5LYM0/exec';
+      const fullEmail = text => /^[^@\s]+@[^@\s.]+(\.[^@\s.]+)*\.[a-z]{2,}$/i.test(text);
+      const form = document.getElementById('signup-form');
+      if (!form) return;
+      const input = form.email;
+      const thanks = form.querySelector('.signup-thanks');
+      input.addEventListener('input', () => input.setCustomValidity(''));
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const email = input.value.trim();
+        if (!fullEmail(email)) {
+          input.setCustomValidity('Enter a full email address, like name@example.com');
+          input.reportValidity();
+          return;
+        }
+        fetch(SHEET_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          body: new URLSearchParams({ kind: 'signup', email, page: location.pathname })
+        }).catch(() => {});
+        form.classList.add('done');
+        thanks.hidden = false;
+      });
+    })();
+  </script>
 
 </body>
 </html>

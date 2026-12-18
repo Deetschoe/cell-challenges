@@ -1,8 +1,8 @@
 # Cell Challenges
 
-The website for **Cell Challenges**, the nonprofit side of [VrtlBio](https://vrtl.bio).
+The website for **Cell Challenges**, an independent nonprofit project (status in process).
 
-Cell Challenges is a nonprofit in progress. It tests AI predictions about human cells fairly: predictions go in before the experiment runs, real lab results decide, and all the data is made public. Its first focus is human gut organoids.
+Cell Challenges tests AI predictions about human cells fairly: predictions go in before the experiment runs, real lab results decide, and all the data is made public. Challenge 1 opens in spring 2027 on 3D human organoids (exact first tissue pending final scientific review).
 
 VrtlBio is a separate company. It gets no early or exclusive access to data or results.
 
