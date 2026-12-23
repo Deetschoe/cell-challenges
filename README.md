@@ -15,7 +15,7 @@ One static page: plain HTML and CSS, with no build step, no trackers and no cook
 ```
 index.html          the page
 assets/style.css    styles
-assets/img/         the link-preview photo and the Pineabur drawing (neither is on the page)
+assets/img/         the Pineabur drawing (not on the page)
 assets/og.html      source for the link-preview image (og.png)
 screenshots/        previews, not deployed
 ```
@@ -26,6 +26,5 @@ Deploys on Vercel from `main`.
 
 ## Credits
 
-- Human cells photo: ZEISS Microscopy, CC BY 2.0, cropped.
 - Pineabur drawing: our own, hand-drawn.
 - Fonts: Newsreader and IBM Plex Sans, under the SIL Open Font License.
